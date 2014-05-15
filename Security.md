@@ -34,11 +34,12 @@ System users can be members of security group. Membership in security group is d
   "type": "object",
   "properties": {
     "groups": {
-      "type": "object",
-      "properties": {
-        "##Group name##": {
-          "type": "boolean",
-          "required": false
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties" {
+          "registry": "string",
+          "id": "string"
         }
       }
     }
