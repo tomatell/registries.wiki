@@ -16,18 +16,35 @@ Roles are defined as part of _systemCredentials_ property in its own property _r
   "properties": {
     "roles": {
       "type": "object",
-      "properties" : {
-        "roles": {
-          "type": "object",
-          "properties": {
-            "System User": {
-              "type": "boolean",
-              "required": false
-            }
-          }
+      "properties": {
+        "System User": {
+          "type": "boolean",
+          "required": false
         }
       }
     }
   }
 }
 ```
+
+# Groups
+System users can be members of security group. Membership in security group is defined in _systemCredentials_ property in its own property _groups_.  
+```
+"systemCredential": {
+  "type": "object",
+  "properties": {
+    "groups": {
+      "type": "object",
+      "properties": {
+        "##Group name##": {
+          "type": "boolean",
+          "required": false
+        }
+      }
+    }
+  }
+}
+```
+where group name is particular group name.
+
+Groups are organized in tree structure. Each group can have none or exactly one parent group. Groups are defined in special registry.
