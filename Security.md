@@ -18,9 +18,18 @@ Permissions are defined as part of _systemCredentials_ property in its own prope
       "type": "object",
       "properties": {
         "System User": {
-          "type": "boolean",
-          "required": false
+          "title": "Systémový používateľ",
+          "type": "boolean"
+        },
+        "Registry - read": {
+          "title": "Zobrazenie dát registrov",
+          "type": boolean"
+        },
+        "Registry - write": {
+          "title": "Modifikácia dát registrov",
+          "type": boolean"
         }
+
       }
     }
   }
