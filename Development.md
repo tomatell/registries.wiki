@@ -15,3 +15,6 @@ To build sources execute `grunt` command without specifying task. To watch code 
 
 # Run
 To execute server side code run command `node build/server/server.js`. Do not forget to build source code prior of running or use `grunt watch` task.
+
+# Commit
+Prior commit of changes into repository run `grunt mrpropper` task to clean all unnecessary garbage from directory structure.
