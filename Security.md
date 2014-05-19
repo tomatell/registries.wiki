@@ -115,3 +115,4 @@ Hash pre bezpečnostný token sa definuje ako `uuid+IP+loginName`
 ## Proces odhlásenia
 * používateľ klikne na akciu odhlásiť
 * server overí prihlásenia a následne pre záznam loginName, IP, aktuálny čas a securityToken nastaví valid na false
+* zmažú sa koláčiky
