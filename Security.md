@@ -29,7 +29,7 @@ Permissions are defined as part of _systemCredentials_ property in its own prope
           "title": "Modifikácia dát registrov",
           "type": boolean"
         }
-
+        ...
       }
     }
   }
