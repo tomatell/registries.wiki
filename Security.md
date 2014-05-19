@@ -103,11 +103,15 @@ Hash pre bezpečnostný token sa definuje ako `uuid+IP+loginName`
 * používateľ zadá do okna meno a heslo
 * server overí hash
 * vygeneruje security token a tento token sa pošle späť používateľovi ako koláčik `securityToken` a koláčik `loginName`
-* do DB sa uloží loginName, IP, aktuálny čas a securityToken
+* do DB sa uloží loginName, IP, aktuálny čas a securityToken, valid
 
 
 ## Proces overenia prihlásenia
 * používateľ urobí request na server, v ktorom posiela aj koláčiky securityToken a loginName
-* server overí existenciu záznamu v logoch prihlásenia: `WHERE loginName=:loginName and securityToken=:securityToken and IP=:IP and čas < aktuálny čas - 15 minút`
+* server overí existenciu záznamu v logoch prihlásenia: `WHERE loginName=:loginName and securityToken=:securityToken and IP=:IP and čas < aktuálny čas - 15 minút and valid=true`
 * Ak takýto záznam neexistuje, access denied
-* Ak existuje, do DB sa uloží záznam loginName, IP, aktuálny čas a securityToken
+* Ak existuje, v DB sa updatuje záznam loginName, IP, aktuálny čas a securityToken a valid
+
+## Proces odhlásenia
+* používateľ klikne na akciu odhlásiť
+* server overí prihlásenia a následne pre záznam loginName, IP, aktuálny čas a securityToken nastaví valid na false
