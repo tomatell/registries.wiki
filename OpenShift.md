@@ -1,3 +1,6 @@
+Vytvorenie škálovateľnej aplikácie:  
+`rhc app create -a registries -n unionsoft -s --no-git nodejs-0.10 mongodb-2.4`
+
 Získanie url pre DB kde `registriesdb` a `unionsoft` môže byť nahradené za správne mená inštancií:  
 `rhc ssh registriesdb -n unionsoft -- 'env|grep OPENSHIFT_MONGODB_DB_URL'|head -n 1|sed -e 's/OPENSHIFT_MONGODB_DB_URL=//'`
 
