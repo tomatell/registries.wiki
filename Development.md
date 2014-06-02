@@ -5,6 +5,10 @@ This page describes base information required for development.
 **tests/** - all tests  
 **build/** - build process creates and fills this directory by finally processed data or runtime environment  
 
+# Prerequisites
+You should have installed:  
+`gem install sass`
+
 # Checkout
 After fresh checkout of repository you need to install required components. Do it by `npm install` and `bower install`. Those steps are required only immediately after checkout but prior first attempt to build project.
 
