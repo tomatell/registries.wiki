@@ -48,6 +48,7 @@ Teraz predpokladajme člena klubu Šamorín. Predpokladajme tiež, pri zobrazova
     ...
     "club": {
       "$objectLink": {
+        "$registry": "clubs",
         "name": "name",
         "city": "address.city"
       },
@@ -56,3 +57,5 @@ Teraz predpokladajme člena klubu Šamorín. Predpokladajme tiež, pri zobrazova
   }
 }
 ```
+
+`$objectLink.$registry` je voliteľná property pre definovanie štandardnej schémy. Táto vlastnosť môže byť použitá napr. pre frontend a generovanie autocomplete dát pre referencie.
