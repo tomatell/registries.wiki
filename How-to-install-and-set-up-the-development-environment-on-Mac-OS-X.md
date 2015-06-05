@@ -4,6 +4,7 @@ The following steps describe how to install and set up environment on Mac OS X.
 
 - Run Safari.
 - Access "http://www.google.com/chrome/" from Safari.
+![Access the Chrome download link from Safari](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.12.34.png)
 - Click the "Download now" button.
 - Drag the Chrome icon to the Application folder to install Google Chrome.
 
