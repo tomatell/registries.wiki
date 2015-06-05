@@ -30,6 +30,7 @@ Enter "git" at the terminal prompt. If git is not installed, it will prompt you 
 
 - Github Configuration
 If you do not have a Github account, access "https://github.com/" form the browser. Make sure you prepare an email address to register a new account on Github.
+![Access "https://github.com/"](https://github.com/tomtell/images/blob/5c9a8c82a76e9fc7f812cf4deec90e6d55785ddd/Screen%20Shot%202015-06-05%20at%2011.49.14.png)
 
 - Forking project repositories to your Github account
 Go to "https://github.com/sosik/". Click the link to the "registries" repository.
