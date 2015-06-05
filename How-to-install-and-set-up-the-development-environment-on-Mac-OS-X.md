@@ -25,6 +25,7 @@ The following steps describe how to install and set up environment on Mac OS X.
 - Installing Git Client
 Run a terminal from clicking "LaunchPad->Others->Terminal".
 Enter "git" at the terminal prompt. If git is not installed, it will prompt you to install the development tool. Click "Install" at the prompt dialog.
+![Click "Install" at the prompt dialog](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.39.25.png)
 
 - Github Configuration
 If you do not have a Github account, access "https://github.com/" form the browser. Make sure you prepare an email address to register a new account on Github.
