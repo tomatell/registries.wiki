@@ -16,7 +16,9 @@ The following steps describe how to install and set up environment on Mac OS X.
 ### 2. Run Google Chrome
 
 - Click on the Chrome icon to run Google Chrome.
+![Click on the Chrome icon to run Google Chrome](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.20.55.png)
 - Chrome will ask you with a prompt whether or not to set Google Chrome as your default browser. If you want to leave Safari as your default browser, uncheck "Set Google Chrome as your default browser".
+![Choose your default browser](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.22.29.png)
 
 ### 3. Installing development tools
 
