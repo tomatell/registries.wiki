@@ -36,6 +36,7 @@ If you do not have a Github account, access "https://github.com/" form the brows
 Go to "https://github.com/sosik/". Click the link to the "registries" repository.
 ![](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.52.55.png)
 Click the "Fork" icon on the top right corner of the page and copy sosic/registries to your account.
+![Click the Fork icon](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.54.26.png)
 The same steps are applied to copy the customers' data; i.e. registries-data-szh and so forth.
 On each of your forked repository page, you will see "HTTPS clone URL" on the right. Copy this URL.
 
