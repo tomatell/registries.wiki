@@ -1,0 +1,1 @@
+The following steps describe how to install and set up environment on Mac OS X.
