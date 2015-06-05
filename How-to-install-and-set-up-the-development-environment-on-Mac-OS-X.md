@@ -11,6 +11,7 @@ The following steps describe how to install and set up environment on Mac OS X.
 - Click the "googlechrome.dmg" from the Download icon at Dock.
 ![Click googlechrome.dmg](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.16.54.png)
 - Drag the Chrome icon to the Application folder to install Google Chrome.
+![Drag the Chrome icon to the Application folder to begin installation.](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.18.33.png)
 
 ### 2. Run Google Chrome
 
