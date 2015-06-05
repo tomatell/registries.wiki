@@ -32,4 +32,8 @@ On each of your forked repository page, you will see "HTTPS clone URL" on the ri
 * SZH repository  https://github.com/sosik/registries-data-szh
 
 - Cloning the repositories to your local disk.
-Now return to the terminal and type "git clone " followed by the URL copied from the repository page; i.e. Command + v if you have copied from the previous page.
+Now return to the terminal and set up your work space. Typically, you can create a folder such as "development" below your default root folder. cd to the development folder and type "git clone " followed by the URL copied from the repository page; i.e. Command + v if you have copied from the previous page.
+
+- Now access "http://nodejs.org" from Chrome to install Node.js.
+- After successful installation of Node.js, run the following command from the terminal to install bower.
+sudo npm install -g bower
