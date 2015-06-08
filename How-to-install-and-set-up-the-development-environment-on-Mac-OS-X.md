@@ -128,3 +128,9 @@ terminal
 </plist>
 ```
 
+  Copy the above file to the following folder.
+```
+  /Library/LaunchAgents
+```
+
+  Restart the system. MongoDB should be running when the system is restarted.
