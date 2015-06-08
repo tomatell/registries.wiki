@@ -54,30 +54,30 @@ Now return to the terminal and set up your work space. Typically, you can create
   sudo npm install -g bower
 ```
 - Now execute the following command from the terminal.
-
+```
   bower install
-
+```
 - Install a Grunt client by executing the following command from the terminal.
-
+```
   sudo npm install -g grunt-cli
-
+```
 - Install Homebrew from the following URL on the browser.
-
+```
   http://brew.sh
-
+```
 - Update the brew by executing the following command from the terminal.
-
+```
   brew update
-
+```
 - Now install MongoDB by executing Homebrew from the terminal. Note OpenSSL must be required.
-
+```
   brew install mongodb--with--openssl
-
+```
 - The next step is create the data directory for the MongoDB. Execute the following command from the   
 terminal
-
+```
   mkdir -p /data/db
-
+```
   Before running MongoDB for the first time, ensure that the user account running mongod had read and
   write permissions for the directory.
 
@@ -87,7 +87,44 @@ terminal
   /user/local/Cellar/mongodb/{version number}/
 
   Hence, if the version of MongoDB installed is 3.0.3,  the plist file will be installed as follows:
+```
   /user/local/Cellar/mongodb/3.0.3/homebrew.mxcl.mongodb.plist
-
+```
   Edit the homebrew.mxl.mongodb.plist. (e.g. vim /user/local/Cellar/mongodb/3.0.3/homebrew.mxcl.mongodb.plist)
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>HardResourceLimits</key>
+	<dict>
+		<key>NumberOfFiles</key>
+		<integer>4096</integer>
+	</dict>
+	<key>KeepAlive</key>
+	<false/>
+	<key>Label</key>
+	<string>homebrew.mxcl.mongodb</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/Cellar/mongodb/3.0.3/bin/mongod</string>
+		<string>--config</string>
+		<string>/usr/local/etc/mongod.conf</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>SoftResourceLimits</key>
+	<dict>
+		<key>NumberOfFiles</key>
+		<integer>4096</integer>
+	</dict>
+	<key>StandardErrorPath</key>
+	<string>/usr/local/var/log/mongodb/output.log</string>
+	<key>StandardOutPath</key>
+	<string>/usr/local/var/log/mongodb/output.log</string>
+	<key>WorkingDirectory</key>
+	<string>/usr/local</string>
+</dict>
+</plist>
+```
 
