@@ -50,9 +50,9 @@ Now return to the terminal and set up your work space. Typically, you can create
 - Now access "http://nodejs.org" from Chrome to install Node.js.
 
 - After successful installation of Node.js, run the following command from the terminal to install bower.
-
+```
   sudo npm install -g bower
-
+```
 - Now execute the following command from the terminal.
 
   bower install
