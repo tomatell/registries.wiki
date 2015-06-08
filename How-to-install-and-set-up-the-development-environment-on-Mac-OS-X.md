@@ -136,6 +136,7 @@ terminal
   Restart the system. MongoDB should be running when the system is restarted.
 
 - Alternately, you can run the Membery server and Portal server from the following bash scripts, given that the server modules are located at /Users/unionsoft/development/registries.
+  
   Server
 ```
 #!/bin/bash
