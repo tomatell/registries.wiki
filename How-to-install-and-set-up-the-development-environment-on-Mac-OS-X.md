@@ -48,5 +48,28 @@ On each of your forked repository page, you will see "HTTPS clone URL" on the ri
 Now return to the terminal and set up your work space. Typically, you can create a folder such as "development" below your default root folder. cd to the development folder and type "git clone " followed by the URL copied from the repository page; i.e. Command + v if you have copied from the previous page.
 
 - Now access "http://nodejs.org" from Chrome to install Node.js.
+
 - After successful installation of Node.js, run the following command from the terminal to install bower.
-sudo npm install -g bower
+  sudo npm install -g bower
+
+- Now execute the following command from the terminal.
+  bower install
+
+- Install a Grunt client by executing the following command from the terminal.
+  sudo npm install -g grunt-cli
+
+- Install Homebrew from the following URL on the browser.
+  http://brew.sh
+
+- Update the brew by executing the following command from the terminal.
+  brew update
+
+- Now install MongoDB by executing Homebrew from the terminal. Note OpenSSL must be required.
+  brew install mongodb--with--openssl
+
+- The next step is create the data directory for the MongoDB. Execute the following command from the   
+terminal
+  mkdir -p /data/db
+
+  Before running MongoDB for the first time, ensure that the user account running mongod had read and 
+  write permissions for the directory.
