@@ -71,5 +71,5 @@ Now return to the terminal and set up your work space. Typically, you can create
 terminal
   mkdir -p /data/db
 
-  Before running MongoDB for the first time, ensure that the user account running mongod had read and 
+  Before running MongoDB for the first time, ensure that the user account running mongod had read and
   write permissions for the directory.
