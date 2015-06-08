@@ -20,7 +20,7 @@ The following steps describe how to install and set up environment on Mac OS X.
 - Chrome will ask you with a prompt whether or not to set Google Chrome as your default browser. If you want to leave Safari as your default browser, uncheck "Set Google Chrome as your default browser".
 ![Choose your default browser](https://github.com/tomtell/images/blob/master/Screen%20Shot%202015-06-05%20at%2011.22.29.png)
 
-### 3. Installing development tools
+### 3. Installing development tools and Sever modules
 
 - Installing Git Client
 Run a terminal from clicking "LaunchPad->Others->Terminal".
@@ -80,3 +80,14 @@ terminal
 
   Before running MongoDB for the first time, ensure that the user account running mongod had read and
   write permissions for the directory.
+
+- Set up MongoDB service to run automatically at the system startup.
+
+  Startup script (plist) template comes with the installation of MongoDB. Usually, installed at
+  /user/local/Cellar/mongodb/{version number}/
+
+  Hence, if the version of MongoDB installed is 3.0.3,  the plist file will be installed as follows:
+  /user/local/Cellar/mongodb/3.0.3/homebrew.mxcl.mongodb.plist
+
+  Edit the homebrew.mxl.mongodb.plist. (e.g. vim /user/local/Cellar/mongodb/3.0.3/homebrew.mxcl.mongodb.plist)
+
